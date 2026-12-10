@@ -1,0 +1,7 @@
+# Libraries needed by the Stock Market Dashboard.
+# Tested with: streamlit 1.40 - 1.68, pandas 2.2 - 3.0, plotly 5.24 - 7.2, numpy 2.0 - 2.5, yfinance 0.2.54 - 1.8
+streamlit>=1.40,<2
+pandas>=2.0,<4
+numpy>=1.24
+plotly>=5.18,<8
+yfinance>=0.2.54,<2
